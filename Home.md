@@ -15,4 +15,4 @@ Below you’ll find everything you need to understand how the project is structu
 ---
 
 💅 *Because beauty starts with a smooth booking experience.*  
-— _omgg_beats dev team_
+— _omggbeats dev team_
