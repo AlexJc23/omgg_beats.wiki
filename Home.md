@@ -1,7 +1,7 @@
-# 💖 Welcome to the omgg_beats Wiki! 💇‍♀️✨  
+# 💖 Welcome to the omggbeats Wiki! 💇‍♀️✨  
 Your digital beauty studio — book it, glam it, love it.
 
-**omgg_beats** is a sleek appointment-booking app built for beauty professionals and clients alike. Whether you're here to schedule a glow-up, manage services, or run the whole salon — you're in the right place.
+**Omggbeats** is a sleek appointment-booking app built for beauty professionals and clients alike. Whether you're here to schedule a glow-up, manage services, or run the whole salon — you're in the right place.
 
 Below you’ll find everything you need to understand how the project is structured:
 
