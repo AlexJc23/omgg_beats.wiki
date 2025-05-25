@@ -1,11 +1,16 @@
-Welcome to the omgg_beats wiki!
+# 💖 Welcome to the omgg_beats Wiki! 💇‍♀️✨  
+Your digital beauty studio — book it, glam it, love it.
 
+**omgg_beats** is a sleek appointment-booking app built for beauty professionals and clients alike. Whether you're here to schedule a glow-up, manage services, or run the whole salon — you're in the right place.
 
+Below you’ll find everything you need to understand how the project is structured:
 
-[Schema](https://github.com/AlexJc23/omgg_beats/wiki/Schema)
+* [Schema](https://github.com/AlexJc23/omgg_beats/wiki/Schema)
+* [RESTful endpoint api](https://github.com/AlexJc23/omgg_beats/wiki/RESTful-endpoint-API)
+* [User Stories](https://github.com/AlexJc23/omgg_beats/wiki/User-Stories)
+* [Wireframes](https://github.com/AlexJc23/omgg_beats/wiki/Wireframes-created-with-Figma)
 
-[RESTful endpoint api](https://github.com/AlexJc23/omgg_beats/wiki/RESTful-endpoint-API)
+---
 
-[User Stories](https://github.com/AlexJc23/omgg_beats/wiki/User-Stories)
-
-[Wireframes](https://github.com/AlexJc23/omgg_beats/wiki/Wireframes-created-with-Figma)
+💅 *Because beauty starts with a smooth booking experience.*  
+— _omgg_beats dev team_
