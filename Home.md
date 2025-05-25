@@ -10,6 +10,7 @@ Below you’ll find everything you need to understand how the project is structu
 * [RESTful endpoint api](https://github.com/AlexJc23/omgg_beats/wiki/RESTful-endpoint-API)
 * [User Stories](https://github.com/AlexJc23/omgg_beats/wiki/User-Stories)
 * [Wireframes](https://github.com/AlexJc23/omgg_beats/wiki/Wireframes-created-with-Figma)
+* [Redux](https://github.com/AlexJc23/omgg_beats/wiki/Redux)
 
 
 ---
