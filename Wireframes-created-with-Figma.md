@@ -1,0 +1,1 @@
+The wireframes for this project can be found [here](https://www.figma.com/design/1yFlUdOnhHDBpL52nfkNYv/Omgg.beats?node-id=0-1&t=wmvulgxLzTGYcVI7-1). 
